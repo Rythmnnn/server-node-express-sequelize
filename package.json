@@ -13,7 +13,7 @@
     "express",
     "sequelize"
   ],
-  "author": "RIjal Dzulfikor",
+  "author": "Muhammad Agung Wibawa Putra",
   "license": "ISC",
   "dependencies": {
     "bcryptjs": "^3.0.3",
