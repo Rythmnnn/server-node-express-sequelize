@@ -1,0 +1,38 @@
+{
+  "name": "server-node-express-sequelize",
+  "version": "1.0.0",
+  "description": "service backend using seqelize library",
+  "main": "server.js",
+  "scripts": {
+    "test": "npm run test",
+    "dev": "nodemon server.js",
+    "dev:ts": "ts-node-dev --respawn --transpile-only ts-api/app.ts"
+  },
+  "keywords": [
+    "backend",
+    "express",
+    "sequelize"
+  ],
+  "author": "RIjal Dzulfikor",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "body-parser": "^2.2.2",
+    "cors": "^2.8.6",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "express-validator": "^7.3.1",
+    "jsonwebtoken": "^9.0.3",
+    "mysql2": "^3.19.1",
+    "nodemon": "^3.1.14",
+    "sequelize": "^6.37.8",
+    "sequelize-cli": "^6.6.5"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^4.17.25",
+    "@types/node": "^20.19.39",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.9.3"
+  }
+}
